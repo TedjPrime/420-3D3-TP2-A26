@@ -27,7 +27,6 @@ class Catalogue:
                     id=d["id"],
                     nom=d["nom"],
                     description=d["description"],
-                    prix=d["prix"],
                     nb_ventes=d["nb_ventes"],
                     image_url=d["image_url"],
                     rabais=d.get("rabais", 0.0)
