@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from catalogue import Bundle
+from models.bundle import Bundle
 
 
 class StrategieAffichage(ABC):
